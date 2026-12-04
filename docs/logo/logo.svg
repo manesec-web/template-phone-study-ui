@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Phone Study UI Template Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221c44" />
+      <stop offset="52%" stop-color="#4a3f9f" />
+      <stop offset="100%" stop-color="#c9853f" />
+    </linearGradient>
+    <linearGradient id="cardFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f3efe6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="132" y="96" width="248" height="320" rx="34" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.28)" stroke-width="6" transform="rotate(-7 256 256)" />
+  <rect x="136" y="92" width="240" height="328" rx="32" fill="url(#cardFront)" />
+  <rect x="176" y="140" width="160" height="22" rx="11" fill="#4a3f9f" opacity="0.18" />
+  <rect x="196" y="200" width="120" height="26" rx="13" fill="#24213a" />
+  <rect x="176" y="250" width="160" height="16" rx="8" fill="#5c5872" opacity="0.65" />
+  <rect x="206" y="282" width="100" height="16" rx="8" fill="#7c3aed" opacity="0.7" />
+  <rect x="176" y="346" width="160" height="34" rx="12" fill="#4a3f9f" />
+</svg>
